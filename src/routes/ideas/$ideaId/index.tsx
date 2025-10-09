@@ -1,7 +1,7 @@
 import { createFileRoute } from '@tanstack/react-router'
 
 const fetchIdea = async(id:string) => {
-    const res = await fetch(`http://localhost:8000/ideas/${id}`);
+    const res = await fetch(`/api/ideas/${id}`);
     if (!res.ok) throw new Error ("Failed to fetch data");
     return res.json()
 }

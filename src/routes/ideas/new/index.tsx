@@ -40,7 +40,10 @@ function NewIdeasPage() {
       alert("Something went wrong")
     }
   }
-  return <div className='space-y-6'>
+  return (
+
+  <div className='space-y-6'>
+    
     <h1 className='text-3xl font-bold mb-6'>Create New Idea</h1>
     <form onSubmit={handleSubmit} className="space-y-4">
         <div>
@@ -122,4 +125,5 @@ function NewIdeasPage() {
         </div>
     </form>
   </div>
+  )
 }

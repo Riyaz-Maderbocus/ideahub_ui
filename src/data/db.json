@@ -71,18 +71,6 @@
         "ai"
       ],
       "createdAt": "2025-04-24T13:10:00.000Z"
-    },
-    {
-      "id": "b876",
-      "title": "Ray's Idea",
-      "summary": "Some new Idea",
-      "description": "This Idea will be really awesome",
-      "tags": [
-        "web",
-        "dev",
-        "programming"
-      ],
-      "createdAt": "2025-10-10T15:16:55.696Z"
     }
   ]
 }

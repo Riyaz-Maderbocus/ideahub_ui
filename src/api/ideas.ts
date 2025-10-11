@@ -20,3 +20,7 @@ export const createIdea = async(newIdea: {
   const res = await api.post("/ideas", {...newIdea, createdAt: new Date().toISOString()})
   return res.data
 }
+
+export const deleteIdea = async (ideaId:string):Promise<void> => {
+  await api.delete(`/ideas/${ideaId}`);
+};
